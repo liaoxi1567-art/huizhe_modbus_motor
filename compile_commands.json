@@ -1,0 +1,12 @@
+[
+  {
+    "directory": "/home/liao/linux-practice/c-practice/motor1",
+    "command": "gcc -g -O0 -Wall -Wextra -I/home/liao/opt/libmodbus-local/usr/include main.c motor.c -o main -L/home/liao/opt/libmodbus-local/usr/lib/x86_64-linux-gnu -Wl,-rpath,/home/liao/opt/libmodbus-local/usr/lib/x86_64-linux-gnu -lmodbus",
+    "file": "/home/liao/linux-practice/c-practice/motor1/main.c"
+  },
+  {
+    "directory": "/home/liao/linux-practice/c-practice/motor1",
+    "command": "gcc -g -O0 -Wall -Wextra -I/home/liao/opt/libmodbus-local/usr/include main.c motor.c -o main -L/home/liao/opt/libmodbus-local/usr/lib/x86_64-linux-gnu -Wl,-rpath,/home/liao/opt/libmodbus-local/usr/lib/x86_64-linux-gnu -lmodbus",
+    "file": "/home/liao/linux-practice/c-practice/motor1/motor.c"
+  }
+]
